@@ -33,8 +33,6 @@ A administrer en 20 min à 8h, 14h, 18h, et 22h  jusqu'au 26/03/2023"
 * authoredOn = "2025-07-23T10:33:00+01:00"
 * requester.reference = "Practitioner/smart-Practitioner-71482713"
 * dosageInstruction.timing.repeat.boundsPeriod.end = "2023-03-26"
-* dosageInstruction.timing.repeat.duration = 20
-* dosageInstruction.timing.repeat.durationUnit = #min
 * dosageInstruction.timing.repeat.timeOfDay[0] = "08:00:00"
 * dosageInstruction.timing.repeat.timeOfDay[+] = "14:00:00"
 * dosageInstruction.timing.repeat.timeOfDay[+] = "18:00:00"
@@ -43,3 +41,5 @@ A administrer en 20 min à 8h, 14h, 18h, et 22h  jusqu'au 26/03/2023"
 * dosageInstruction.doseAndRate.doseQuantity.unit = "mg"
 * dosageInstruction.doseAndRate.doseQuantity.system = $unitsofmeasure
 * dosageInstruction.doseAndRate.doseQuantity.code = #mg
+* dosageInstruction.doseAndRate.rateRatio.numerator = 1 $unitsofmeasure#mg "mg"
+* dosageInstruction.doseAndRate.rateRatio.denominator = 20 $unitsofmeasure#min "min"
