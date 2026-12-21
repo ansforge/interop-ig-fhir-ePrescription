@@ -389,11 +389,11 @@ De ce fait, le rapport entre les caractéristiques du médicament prescrit compo
 
 Dans un médicament composé, permet d'exprimer à quel médicament composant, quelle ressource *Medication*, se réferre l'expression de la dose.
 
-Ex: Permet de rapporter l'expression de la quantité 4g de la dose, au médicament céfotaxine du médicament composé céfotaxine dans 100 mL de glucose 5%.
+Ex: Permet de rapporter l'expression de la quantité 4g de la dose, au médicament céfotaxime du médicament composé céfotaxime dans 100 mL de glucose 5%.
 
 Cette information est portée par l'extension [*FrBasisOfDoseComponent*](StructureDefinition-fr-basis-of-dose-component.html) de l'élément `doseAndRate` du type complex *Dosage* qui s'applique à l'élément `dosageInstruction`* de la ressource *MedicationRequest*.
 
-Voir exemple [céfotaxine dans G5 100 mL, 4g céfotaxine en 20 min toutes les 6h pendant 4j](Bundle-Presc-MiniperfCefotaxime-En20min-Pdt4j.html)
+Voir exemple [céfotaxime dans G5 100 mL, 4g céfotaxime en 20 min toutes les 6h pendant 4j](Bundle-Presc-MiniperfCefotaxime-En20min-Pdt4j.html)
 
 Note PN13:
 
@@ -404,13 +404,13 @@ Note PN13:
 
 Dans un médicament composé, permet d'exprimer quel composant, quelle ressource *Medication*, est le soluté.
 
-Ex: Permet de marquer le glucose 5% comme étant le soluté dans le médicament composé céfotaxine dans 100 mL de glucose 5%.
+Ex: Permet de marquer le glucose 5% comme étant le soluté dans le médicament composé céfotaxime dans 100 mL de glucose 5%.
 
 Cette information est portée par l'extension [*FrIsVehicle*](StructureDefinition-fr-is-vehicle.html).
 
 Cette extension est appliquée à l'élément `ingredient` de la ressource *Medication* composée.
 
-Voir l'exemple [céfotaxine dans miniperf G5 100 mL, 4g céfotaxine en 20 min toutes les 6h pendant 3j](Bundle-Presc-MiniperfCefotaxime-En20min-Pdt3j.html)
+Voir l'exemple [céfotaxime dans miniperf G5 100 mL, 4g céfotaxime en 20 min toutes les 6h pendant 3j](Bundle-Presc-MiniperfCefotaxime-En20min-Pdt3j.html)
 
 Note PN13:
 

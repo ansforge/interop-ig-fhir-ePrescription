@@ -47,7 +47,7 @@ Pour les règles de modélisation illustrées par ces exemples (contraintes sur 
 - [paracétamol+codéine 500 mg+30 mg, 1 à 7h et 18h per os, pendant 5j](Bundle-Presc-ParacetamolCodeine-500mg30mg.html)
 - [Perfusion Glucose 5% 500 mL avec Sodium chlorure 2g et Potassium chlorure 1g, à 10h et 22h sur 12h, pendant 5j](Bundle-Presc-PerfGl-NaCl-KCl-500ml.html)
 - [Perfusion Glucose 5% 1L avec Sodium chlorure 3g et Potassium chlorure 2g, à 10h et 22h sur 12h, pendant 5j](Bundle-Presc-PerfGl-NaCl-KCl-1l.html)
-- marquer l'un des médicaments composant comme étant le soluté du médicament composé: [céfotaxine dans miniperf G5 100 mL, 4g céfotaxine en 20 min toutes les 6h pendant 3j](Bundle-Presc-MiniperfCefotaxime-En20min-Pdt3j.html) Voir [Règles de modélisation des perfusions et seringues électriques](prescription-Modelisation.html#perfusions-et-seringues-électriques), § consacré à l'extension *IsVehicle*
+- marquer l'un des médicaments composant comme étant le soluté du médicament composé: [céfotaxime dans miniperf G5 100 mL, 4g céfotaxime en 20 min toutes les 6h pendant 3j](Bundle-Presc-MiniperfCefotaxime-En20min-Pdt3j.html) Voir [Règles de modélisation des perfusions et seringues électriques](prescription-Modelisation.html#perfusions-et-seringues-électriques), § consacré à l'extension *IsVehicle*
 - [dobutamine 200 mg dans soluté=G5 qsp 40 mL, 400 µg/min pendant 1j](Bundle-Presc-PerfDobutamine-Qsp40mL.html)
 
 ##### Médicament virtuel
@@ -138,7 +138,7 @@ Les niveaux de complexité supplémentaires adressent
   - [HAS - fluindione 20 mg comprimé quadrisécable: 0,5 comprimé au jour 1, et puis 0,75 comprimé au jour 2. Recommencer le cycle de 2 jours, à répéter sur le mois (id_poso=23)](Bundle-HAS-23-1-Presc-Fluindione)
   - [HAS - amiodarone 200 mg comprimé: 1 comprimé pendant 5 jours (du lundi au vendredi), et puis arrêt 2 jours (samedi, dimanche). Recommencer le cycle de 7 jours, à répéter sur le mois (id_poso=23)](Bundle-HAS-23-2-Presc-Amiodarone)
 - l'expression de la quantité d'une dose se référant à l'un des médicaments composant du médicament composé prescrit
-  - [céfotaxine dans G5 100 mL, 4g (céfotaxine) en 20 min toutes les 6h pendant 4j](Bundle-Presc-MiniperfCefotaxime-En20min-Pdt4j.html)
+  - [céfotaxime dans G5 100 mL, 4g (céfotaxime) en 20 min toutes les 6h pendant 4j](Bundle-Presc-MiniperfCefotaxime-En20min-Pdt4j.html)
   - Voir [Règles de modélisation](prescription-Modelisation.html#bodc-basis-of-dose-component), § consacré à l'extension *Basis of Dose Component*
 - l'expression d'une dose réelle pertinente à partir d'une dose théorique fonction de paramètres patient
   - [capécitabine 1800 mg (1000 mg/m²), 7h et 18h per os, pendant 14j](Bundle-Presc-Capecitabine-Dose-Calculee.html)

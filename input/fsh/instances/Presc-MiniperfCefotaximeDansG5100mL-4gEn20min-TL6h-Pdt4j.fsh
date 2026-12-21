@@ -1,7 +1,7 @@
 Instance: Presc-MiniperfCefotaxime-En20min-Pdt4j
 InstanceOf: fr-prescription-bundle-for-example
 Usage: #example
-Description: "céfotaxine dans G5 100 mL, 4g (céfotaxine) en 20 min toutes les 6h pendant 4j"
+Description: "céfotaxime dans G5 100 mL, 4g (céfotaxime) en 20 min toutes les 6h pendant 4j"
 * type = #searchset
 * entry[0].resource = medication-1-Presc-MiniperfCefotaxime-En20min-Pdt4j
 * entry[+].resource = medication-2-Presc-MiniperfCefotaxime-En20min-Pdt4j
@@ -14,7 +14,7 @@ Usage: #inline
 * id = "medication-1-Presc-MiniperfCefotaxime-En20min-Pdt4j"
 * meta.profile = Canonical(fr-medication-noncompound)
 * code = $SMS#100000092662 "céfotaxime"
-* code.text = "CEFOTAXINE"
+* code.text = "CEFOTAXIME"
 
 Instance: medication-2-Presc-MiniperfCefotaxime-En20min-Pdt4j
 InstanceOf: fr-medication-noncompound
